@@ -1,1 +1,1 @@
-Random content
+print("Hello world")
